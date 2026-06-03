@@ -1,0 +1,413 @@
+:root {
+    --green: #2E7D32;
+    --light: #A5D6A7;
+    --white: #fff;
+    --text: #1B1B1B;
+    --orange: #FF9800;
+    --bg: #F7FAF7;
+}
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navbar */
+.navbar {
+    height: 72px;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--green);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    font-weight: 600;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 28px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 28px;
+    border: 2px solid var(--green);
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn.outline {
+    background: white;
+    color: var(--green);
+}
+
+.btn.small {
+    padding: 8px 16px;
+}
+
+/* Hero Section */
+.hero {
+    min-height: calc(100vh - 72px);
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 7%;
+    background: linear-gradient(135deg, #E8F5E9, #FFF8E1);
+}
+
+.tag {
+    background: var(--light);
+    color: var(--green);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.05;
+    margin: 22px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #444;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.hero-card {
+    background: white;
+    border-radius: 28px;
+    padding: 32px;
+    box-shadow: 0 18px 40px rgba(46, 125, 50, 0.18);
+}
+
+.hero-card h3 {
+    color: var(--green);
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Statistics */
+.stats-grid {
+    display: grid;
+    gap: 18px;
+}
+
+.stats-grid div {
+    background: #F1F8E9;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+.stats-grid strong {
+    display: block;
+    font-size: 32px;
+    color: var(--orange);
+}
+
+.stats-grid span {
+    font-weight: 700;
+}
+
+/* Sections */
+.section {
+    padding: 70px 7%;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 35px;
+    color: var(--green);
+}
+
+/* Cards */
+.cards,
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card,
+.food-card,
+.form-card,
+.dash-card {
+    background: white;
+    border-radius: 22px;
+    padding: 26px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.card h3,
+.food-card h3 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+/* CTA Section */
+.cta {
+    text-align: center;
+    background: var(--green);
+    color: white;
+    padding: 70px 7%;
+}
+
+.cta h2 {
+    font-size: 38px;
+}
+
+.cta p {
+    margin: 10px 0 25px;
+}
+
+.cta .btn {
+    background: var(--orange);
+    border-color: var(--orange);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #123b16;
+    color: white;
+}
+
+/* Pages */
+.page {
+    padding: 45px 7%;
+    min-height: 80vh;
+}
+
+.page-title {
+    font-size: 36px;
+    color: var(--green);
+    margin-bottom: 25px;
+}
+
+/* Forms */
+.form-card {
+    max-width: 560px;
+    margin: auto;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.form-card label {
+    font-weight: 700;
+}
+
+.form-card button {
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* Dashboard */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.dash-card h3 {
+    font-size: 32px;
+    color: var(--green);
+}
+
+/* Search */
+.search-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+/* Food Cards */
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 12px;
+}
+
+/* Badges */
+.badge {
+    display: inline-block;
+    background: #FFF3E0;
+    color: #E65100;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.status {
+    color: var(--green);
+    font-weight: 800;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Tables */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.table th,
+.table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.table th {
+    background: #E8F5E9;
+    color: var(--green);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .cards,
+    .food-grid,
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+}
+
+@media (max-width: 640px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-actions,
+    .search-bar {
+        flex-direction: column;
+    }
+
+    .cards,
+    .food-grid,
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page {
+        padding: 35px 5%;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Food Donation | FoodShare</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">FoodShare</a>
+
+    <nav>
+      <a href="donor-dashboard.html">Dashboard</a>
+      <a href="foods.html">Foods</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title">Add Food Donation</h1>
+
+    <form class="form-card" onsubmit="addFood(event)" enctype="multipart/form-data">
+      <label>Food Name</label>
+      <input name="foodName" placeholder="Example: Rice and Dal" required>
+
+      <label>Food Type</label>
+      <select name="foodType" required>
+        <option value="">Select food type</option>
+        <option>Cooked Food</option>
+        <option>Fruits</option>
+        <option>Bakery</option>
+        <option>Packaged Food</option>
+      </select>
+
+      <label>Quantity</label>
+      <input name="quantity" placeholder="Example: 50 plates" required>
+
+      <label>Description</label>
+      <textarea name="description" placeholder="Enter food details"></textarea>
+
+      <label>Expiry Time</label>
+      <input name="expiryTime" type="datetime-local" required>
+
+      <label>Location</label>
+      <input name="location" placeholder="Bhagalpur, Bihar" required>
+
+      <label>Food Image</label>
+      <input name="image" type="file" accept="image/*">
+
+      <button class="btn" type="submit">Submit Donation</button>
+    </form>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donor Dashboard | FoodShare</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">FoodShare</a>
+
+    <nav>
+      <a href="add-food.html">Add Food</a>
+      <a href="foods.html">Foods</a>
+      <button onclick="logout()" class="btn small">Logout</button>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title">Donor Dashboard</h1>
+
+    <div class="table-container">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Food Name</th>
+            <th>Quantity</th>
+            <th>Location</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody id="donorFoods">
+          <!-- Donor food data will load here -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

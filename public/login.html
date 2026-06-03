@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | FoodShare</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">FoodShare</a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title">Login</h1>
+
+    <form class="form-card" onsubmit="loginUser(event)">
+      <label>Email</label>
+      <input name="email" type="email" placeholder="Enter your email" required>
+
+      <label>Password</label>
+      <input name="password" type="password" placeholder="Enter your password" required>
+
+      <button class="btn" type="submit">Login</button>
+
+      <p>
+        New user?
+        <a href="register.html">Create account</a>
+      </p>
+    </form>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
